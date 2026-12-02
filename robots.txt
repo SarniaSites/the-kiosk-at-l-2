@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sarniasites.github.io/the-kiosk-at-l-2/sitemap.xml
