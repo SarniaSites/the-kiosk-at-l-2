@@ -27,9 +27,9 @@ _shots/                 screenshots for the team (not published)
 | ink | `#12343d` | Text, dark grounds (the shaded kiosk front at dusk) |
 | action | `#04708c` | Call and form buttons, links only (the blue kiosk doors, deepened) |
 | wall | `#8dc5b7` / `#d3ebe3` / `#eef6f2` | Grounds, marquee band, dune edges (the mint kiosk walls) |
-| sun | `#f5915f` / `#f8b197` | The sun, markers, "Book a party" buttons, handwritten notes (the sunset in their photo) |
+| sun | `#f6b532` / `#fcd57a` / `#fde3a0` | The sun, markers, the parties section ground, "Book a party" button (the yellow soft-serve and the yellow float at the kiosk door) |
 | accent | `#b3203a` | Form errors, one bunting colour (the red kilim tablecloths) |
-| dusk | `#0f2c35` | Hero foot, contact and footer |
+| dusk | `#0f2c35` | Contact and footer |
 
 Fonts: **Caprasimo** (display, like the kiosk's hand-painted signs), **Onest Variable** (body), **Gochi Hand** (handwritten captions and notes). The business has no logo on Facebook (the profile picture is a sunset photo), so the header uses a typeset wordmark. Nothing was invented as a logo; the favicon is a simple sun-over-the-dunes mark.
 
@@ -49,6 +49,7 @@ Fonts: **Caprasimo** (display, like the kiosk's hand-painted signs), **Onest Var
 - [ ] Switch the form from the team's email to the client's (`deirdredudleyowen@gmail.com`?) and activate FormSubmit
 - [ ] Confirm phone and email; get the client to sign off the menu wording and the party copy
 - [ ] Assumptions to check: party/event hire is based on one customer's review of an 18th birthday on the terrace plus a post about "special events" (they may want different wording or not to advertise it); menu groupings by time of day are ours; "Dogs welcome" comes from the sign in their photo; the access-road line comes from a post
+- [ ] Hero photo is the north-coast rocks shot (graded brighter and warmer). The sunset profile photo was too small to use full-screen; it could come back if the client sends a larger original
 - [ ] Left out: the review/follower numbers, the weather-and-puddles post detail, the surfboard artwork in the cover photo (cropped), and the "AI-generated content" watermark on the cover image (cropped out)
 - [ ] Optional: transfer the repo to the client's own GitHub if they want it
 

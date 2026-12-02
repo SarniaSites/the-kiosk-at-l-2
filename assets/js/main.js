@@ -88,7 +88,7 @@
     var tabs = $$('[role="tab"]', dial), panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
     var STOPS = [0.12, 0.38, 0.62, 0.88];
     var CX = 200, CY = 200, R = 170;
-    var skies = [[238, 246, 242], [230, 243, 245], [244, 238, 226], [251, 228, 214]]; // morning mint → clear blue → warm → evening coral
+    var skies = [[238, 246, 242], [230, 243, 245], [246, 242, 224], [253, 240, 204]]; // morning mint → clear blue → warm → afternoon sun
     fill.setAttribute('pathLength', '1');
     fill.style.strokeDasharray = '1 1';
     var stopEls = STOPS.map(function (p, i) {
@@ -169,7 +169,7 @@
     svgB.setAttribute('preserveAspectRatio', 'xMidYMin meet');
     bLine.setAttribute('d', 'M-10 18 Q ' + (W * 0.25) + ' 92 ' + (W * 0.5) + ' 30 T ' + (W + 10) + ' 26');
     while (bG.firstChild) bG.removeChild(bG.firstChild);
-    var colours = ['#f5915f', '#8dc5b7', '#eef6f2', '#058caf', '#b3203a', '#f8b197'];
+    var colours = ['#12343d', '#8dc5b7', '#ffffff', '#058caf', '#b3203a', '#5c9e8e'];
     var L = bLine.getTotalLength(), n = Math.round(L / 56);
     for (var k = 1; k < n; k++) {
       var p1 = bLine.getPointAtLength(L * k / n - 14), p2 = bLine.getPointAtLength(L * k / n + 14);

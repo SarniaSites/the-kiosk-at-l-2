@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://sarniasites.github.io/the-kiosk-at-l-2/images/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Kiosk at L'Ancresse under a pink and orange sunset">
+<meta property="og:image:alt" content="Waves on the rocks at L'Ancresse under a blue sky">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Kiosk at L'Ancresse | Beach café in Guernsey">
 <meta name="twitter:description" content="Homemade food on the beach at L'Ancresse. Open every day, 11:00 to 16:30.">
@@ -27,8 +27,8 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="manifest" href="images/site.webmanifest">
 <link rel="preload" href="assets/fonts/caprasimo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="images/work/sunset-wide.webp" imagesrcset="images/work/sunset-wide-sm.webp 960w, images/work/sunset-wide.webp 1920w" imagesizes="100vw" media="(min-width: 768px)" fetchpriority="high">
-<link rel="preload" as="image" href="images/work/sunset-phone.webp" media="(max-width: 767px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/work/coast-wide.webp" imagesrcset="images/work/coast-wide-sm.webp 960w, images/work/coast-wide.webp 1920w" imagesizes="100vw" media="(min-width: 768px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/work/coast-phone.webp" media="(max-width: 767px)" fetchpriority="high">
 <link rel="stylesheet" href="assets/css/styles.css">
 <script type="application/ld+json">
 {
@@ -128,38 +128,40 @@
 <main id="top">
 
 <!-- ============================================================
-     HERO — the sunset photo, with the kiosk's day drawn across the sky
+     HERO — the north-coast rocks in the sun, with the kiosk's day drawn across the sky
      ============================================================ -->
 <section class="hero" aria-labelledby="hero-title">
   <picture class="hero-photo">
-    <source media="(min-width: 768px)" srcset="images/work/sunset-wide-sm.webp 960w, images/work/sunset-wide.webp 1920w" sizes="100vw">
-    <img src="images/work/sunset-phone.webp" width="900" height="1193" alt="The Kiosk at L'Ancresse at sunset, with its tables and parasols on the terrace and the bay behind" fetchpriority="high" data-parallax>
+    <source media="(min-width: 768px)" srcset="images/work/coast-wide-sm.webp 960w, images/work/coast-wide.webp 1920w" sizes="100vw">
+    <img src="images/work/coast-phone.webp" width="900" height="1382" alt="Waves breaking over the granite rocks at L'Ancresse under a blue sky with white clouds" fetchpriority="high" data-parallax>
   </picture>
   <div class="hero-scrim" aria-hidden="true"></div>
 
   <!-- the day, 11:00 to 16:30, drawn as the sun's path; wide version (matches the 1920×1200 photo) -->
   <svg class="hero-arc hidden md:block" viewBox="0 0 1920 1200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <path id="arc-wide" class="arc-path" d="M140 430 C 420 40, 1100 10, 1451 480"/>
-    <g class="arc-tick" style="--d:.2s"><circle cx="140" cy="430" r="7"/><text x="60" y="400">11:00</text></g>
-    <g class="arc-tick" style="--d:1.5s"><circle cx="1286" cy="312" r="7"/><text x="1310" y="296">16:30</text></g>
-    <circle class="arc-sun" r="16" cx="140" cy="430" data-arc-sun="arc-wide"/>
+    <path id="arc-wide" class="arc-path" d="M1180 560 C 1300 110, 1720 80, 1880 520"/>
+    <g class="arc-tick" style="--d:.2s"><circle cx="1180" cy="560" r="7"/><text x="1204" y="618">11:00</text></g>
+    <g class="arc-tick" style="--d:1.5s"><circle cx="1772" cy="328" r="7"/><text x="1650" y="322">16:30</text></g>
+    <circle class="arc-sun" r="20" cx="1180" cy="560" data-arc-sun="arc-wide"/>
   </svg>
-  <!-- phone version (matches the 900×1431 crop) -->
-  <svg class="hero-arc md:hidden" viewBox="0 0 900 1193" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <path id="arc-phone" class="arc-path" d="M200 380 C 240 60, 480 40, 552 356"/>
-    <g class="arc-tick" style="--d:.2s"><circle cx="200" cy="380" r="9"/><text x="222" y="396">11:00</text></g>
-    <g class="arc-tick" style="--d:1.5s"><circle cx="492" cy="206" r="9"/><text x="524" y="176">16:30</text></g>
-    <circle class="arc-sun" r="18" cx="200" cy="380" data-arc-sun="arc-phone"/>
+  <!-- phone version (matches the 900×1382 crop) -->
+  <svg class="hero-arc md:hidden" viewBox="0 0 900 1382" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path id="arc-phone" class="arc-path" d="M170 640 C 300 420, 600 420, 740 640"/>
+    <g class="arc-tick" style="--d:.2s"><circle cx="170" cy="640" r="9"/><text x="186" y="700">11:00</text></g>
+    <g class="arc-tick" style="--d:1.5s"><circle cx="639" cy="534" r="9"/><text x="540" y="500">16:30</text></g>
+    <circle class="arc-sun" r="22" cx="170" cy="640" data-arc-sun="arc-phone"/>
   </svg>
 
   <div class="hero-inner mx-auto max-w-site px-5 md:px-8">
-    <p class="hero-hand" data-hero-step="1">Open every day, 11:00 till 16:30</p>
-    <h1 id="hero-title" class="hero-title" data-hero-step="2"><span>Homemade food</span> <span>on the beach</span> <span>at L'Ancresse</span></h1>
+    <div class="hero-top">
+      <p class="hero-hand" data-hero-step="1">Open every day, 11:00 till 16:30</p>
+      <h1 id="hero-title" class="hero-title" data-hero-step="2"><span>Homemade food</span> <span>on the beach</span> <span>at L'Ancresse</span></h1>
+    </div>
     <div class="hero-foot" data-hero-step="3">
       <p class="hero-lede">Fat crab sarnies, Guernsey beanjar, octopus stew, cakes and ice creams, from our kiosk in the dunes on Guernsey's north coast.</p>
       <div class="flex flex-wrap items-center gap-3">
         <a href="tel:+447911737751" class="btn btn-action btn-lg"><svg class="h-5 w-5" aria-hidden="true"><use href="#i-phone"/></svg><span class="sm:hidden">Call the kiosk</span><span class="hidden sm:inline">Call 07911 737751</span></a>
-        <a href="#contact" class="btn btn-ghost-light btn-lg">Book a party</a>
+        <a href="#contact" class="btn btn-ghost-dark btn-lg">Book a party</a>
       </div>
     </div>
   </div>
@@ -301,10 +303,10 @@
   <div class="mx-auto grid max-w-site gap-12 px-5 pb-24 pt-32 md:px-8 md:pt-40 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-end">
     <div>
       <h2 id="parties-title" class="parties-title">Parties at the kiosk</h2>
-      <p class="mt-6 max-w-[36rem] text-lg leading-relaxed text-wall-light">We host birthdays and get-togethers on the terrace, right up to sunset. Tell us the date and roughly how many are coming, and we'll sort the food and the bar.</p>
+      <p class="mt-6 max-w-[36rem] text-lg leading-relaxed text-ink-soft">We host birthdays and get-togethers on the terrace, right up to sunset. Tell us the date and roughly how many are coming, and we'll sort the food and the bar.</p>
       <div class="mt-8 flex flex-wrap gap-3">
-        <a href="#contact" class="btn btn-sun btn-lg">Ask about a party</a>
-        <a href="tel:+447911737751" class="btn btn-ghost-light btn-lg"><svg class="h-5 w-5" aria-hidden="true"><use href="#i-phone"/></svg>Call us</a>
+        <a href="#contact" class="btn btn-action btn-lg">Ask about a party</a>
+        <a href="tel:+447911737751" class="btn btn-ghost-dark btn-lg"><svg class="h-5 w-5" aria-hidden="true"><use href="#i-phone"/></svg>Call us</a>
       </div>
     </div>
     <div class="split-list" data-reveal="rise">
@@ -349,7 +351,7 @@
           <path d="M-6 13h68" stroke="#12343d" stroke-width="2" stroke-linecap="round"/>
           <rect x="10" y="22" width="12" height="20" fill="#058caf" stroke="#12343d" stroke-width="2"/>
           <rect x="32" y="22" width="14" height="10" fill="#fff" stroke="#12343d" stroke-width="2"/>
-          <path d="M0 12l6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6" fill="none" stroke="#f5915f" stroke-width="2"/>
+          <path d="M0 12l6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6" fill="none" stroke="#f6b532" stroke-width="2"/>
         </g>
         <text x="282" y="236" class="map-hand">the kiosk</text>
         <text x="40" y="150" class="map-label">L'Ancresse</text>

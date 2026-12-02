@@ -11,8 +11,8 @@ module.exports = {
         action: { DEFAULT: '#04708c', dark: '#035a71', light: '#058caf' },
         // wall – the mint-green kiosk walls (#8dc5b7); used for grounds and blocks
         wall: { DEFAULT: '#8dc5b7', light: '#d3ebe3', faint: '#eef6f2', deep: '#5c9e8e' },
-        // sun – the sunset sky in the profile photo (#f8b197 / #f79979 in the logo sample); markers, the sun, illustrations
-        sun: { DEFAULT: '#f5915f', light: '#f8b197', deep: '#d9612e' },
+        // sun – the yellow soft-serve and the yellow float hanging at the kiosk door (cover photo); the sun, markers, "Book a party"
+        sun: { DEFAULT: '#f6b532', light: '#fcd57a', deep: '#a8650a' },
         // accent – the red kilim tablecloths inside (#aa082f); used rarely
         accent: { DEFAULT: '#b3203a' },
         // dusk – the evening ground for the hero foot and footer
