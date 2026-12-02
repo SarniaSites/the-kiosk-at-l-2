@@ -49,6 +49,7 @@ Fonts: **Caprasimo** (display, like the kiosk's hand-painted signs), **Onest Var
 - [ ] Switch the form from the team's email to the client's (`deirdredudleyowen@gmail.com`?) and activate FormSubmit
 - [ ] Confirm phone and email; get the client to sign off the menu wording and the party copy
 - [ ] Assumptions to check: party/event hire is based on one customer's review of an 18th birthday on the terrace plus a post about "special events" (they may want different wording or not to advertise it); menu groupings by time of day are ours; "Dogs welcome" comes from the sign in their photo; the access-road line comes from a post
+- [ ] Map: the Google Maps embed and "Get directions" use 49.50148, -2.52547 (Google's own pin for the kiosk). The Facebook pack's coordinates (49.50026, -2.52581) land about 135 m south on the common. Confirm the spot with the client
 - [ ] Hero photo is the north-coast rocks shot (graded brighter and warmer). The sunset profile photo was too small to use full-screen; it could come back if the client sends a larger original
 - [ ] Left out: the review/follower numbers, the weather-and-puddles post detail, the surfboard artwork in the cover photo (cropped), and the "AI-generated content" watermark on the cover image (cropped out)
 - [ ] Optional: transfer the repo to the client's own GitHub if they want it
